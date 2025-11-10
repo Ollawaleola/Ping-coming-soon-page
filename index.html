@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Ping coming soon page</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="flex flex-col my-18 items-center px-10 gap-4">
+      <img src="/images/logo.svg" alt="" class="w-10 h-3" />
+
+      <h2
+        class="flex flex-row gap-1 text-neutral-400 text-[22px] sm:text-[28px]"
+      >
+        We are launching
+        <span class="flex flex-col text-blue-950 font-bold">soon!</span>
+      </h2>
+      <p class="flex flex-col text-[12px] text-blue-950">
+        Subscribe and get notified
+      </p>
+      <div>
+        <form
+          form
+          id="subscribeForm"
+          class="flex flex-col sm:flex-row text-[12px] gap-2"
+          action="https://formspree.io/f/xpwordkg"
+          method="POST"
+        >
+          <div class="flex flex-col gap-2">
+            <input
+              class="flex flex-col border rounded-[50px] w-60 h-8 px-6 placeholder-blue-200 transition text-[10px] text-blue-200 hover:text-black"
+              type="text"
+              name="email"
+              id="email"
+              placeholder="Your email address..."
+              required
+            />
+            <p
+              class="flex flex-col text-[8px] text-center sm:text-start sm:pl-6 italic hidden"
+              id="responseMessage"
+              style="margin-top: -5px; color: red"
+            ></p>
+          </div>
+
+          <button
+            class="flex flex-col w-60 h-8 sm:w-30 bg-blue-600 justify-center text-white rounded-[50px] text-[10px] font-semibold hover:bg-blue-500 hover:cursor-pointer transition"
+            type="submit"
+            id="notify"
+          >
+            Notify Me
+          </button>
+        </form>
+      </div>
+      <img
+        src="/images/illustration-dashboard.png"
+        alt=""
+        class="flex flex-col mt-7 sm:mt-5 sm:w-100"
+      />
+
+      <div class="flex flex-row gap-4 mt-30 sm:mt-8">
+        <div
+          class="flex flex-col w-7 h-7 rounded-full bg-white items-center justify-center text-[14px] text-blue-600 border-blue-200 border hover:text-white hover:bg-blue-500 hover:cursor-pointer"
+        >
+          <i class="fa-brands fa-facebook-f"></i>
+        </div>
+
+        <div
+          class="flex flex-col w-7 h-7 rounded-full bg-white items-center justify-center text-[14px] text-blue-600 border-blue-200 border hover:text-white hover:bg-blue-500 hover:cursor-pointer"
+        >
+          <i class="fab fa-x-twitter"></i>
+        </div>
+
+        <div
+          class="flex flex-col w-7 h-7 rounded-full bg-white items-center justify-center text-[14px] text-blue-600 border-blue-200 border hover:text-white hover:bg-blue-500 hover:cursor-pointer"
+        >
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <footer class="flex flex-col text-[10px] text-neutral-400">
+        &copy; Copyright Ping. All rights reserved.
+      </footer>
+    </div>
+
+    <!--------------------------------------------------------->
+    <script src="/main.js"></script>
+  </body>
+</html>
